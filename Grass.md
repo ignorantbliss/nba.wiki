@@ -1,4 +1,4 @@
-Grass blocks are the most common [[normal' blocks]] in Noisy Big Adventure, along with [[Stone]] blocks.
+Grass blocks are the most common [[Normal Blocks]] in Noisy Big Adventure, along with [[Stone]] blocks.
 
 # Details
 **Speed**: Normal  
