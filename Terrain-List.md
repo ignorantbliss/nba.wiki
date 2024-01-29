@@ -1,14 +1,20 @@
 There are a number of different [[Terrain Blocks]] in Noisy Big Adventure.
 
 ## Normal Blocks
+_What Are [[Normal Blocks]]?_
 * [[Grass]]
 * [[Ice]]
 * [[Sand]]
+* [[Slime]]
 * [[Stone]]
-* [[Sprint]]
+* [[Spring]]
 * [[Water]]
 
 ## Special Blocks
-* [[Energy]]
+_What Are [[Special Blocks]]?_
+* [[Boost]]
+* [[Electricity]]
 * [[Finish]]
+* [[Lava]]
 * [[Teleporter]]
+* [[Vanishing]]
