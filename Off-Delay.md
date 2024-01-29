@@ -23,3 +23,8 @@ If you have a [[Button]] and a [[Door]], you can create a 'race' where the playe
 The _activation_ signal from the button is connected to the **Off Delay** node, which is then connected to the _door_. 
 
 If the _Time To Wait_ of the Off Delay node is 5, the player would then have 5 seconds to get from the button to the door.
+
+## See Also
+
+[[Off Delay]]  
+[[Ticktock]]
