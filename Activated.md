@@ -1,6 +1,6 @@
 Many different types of [[Terrain Block|Terrain Blocks]] or [[Props]] can be **Activated**.
 
-Activation can be triggered by either the [[Player]], an [[Enemy]], or through a [[Script|scripting]].
+Activation can be triggered by either the [[Player]], an [[Enemy|Enemies]], or through a [[Script|scripting]].
 
 ### Examples
 
