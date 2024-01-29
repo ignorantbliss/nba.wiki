@@ -9,4 +9,5 @@ The player is bounced high into the air after touching fire, allowing the player
 Lava blocks can also be styled as **Poison Blocks**. These work identically to Lava, but are purple instead of orange/red.
 
 ### Scripting
-While the Finish block itself can be [[scripted|Scripted]], it's usually best to leave the block visible so the player can see where the exit to the level will be. Instead, consider protecting the finish with props, such as [[doors|Door]] or [[spikes|Spikes]].
+_TODO: Future Milestone_  
+When [[Activated]], Lava blocks will _cool_ to a dark version of the [[Stone]] block, allowing the player to touch the block without taking any damage. Once the activation signal stops, they return to Lava.
