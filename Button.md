@@ -1,6 +1,8 @@
 A **Button** is a flat [[prop|Props]] that sits on a [[terrain block|terrain blocks]].
 
-It [[Activates]] and becomes bright when the [[Player]] touches it.
+It [[activates|activated]] and becomes bright when the [[Player]] touches it.
+
+## Usage 
 
 Buttons are often used in [[scripts|Scripting]] when you want to _momentarily_ perform an action. A button stops being activated the moment the player steps off the button. 
 
