@@ -26,5 +26,5 @@ If the _Time To Wait_ of the Off Delay node is 5, the player would then have 5 s
 
 ## See Also
 
-[[Off Delay]]  
+[[On Delay]]  
 [[Ticktock]]
