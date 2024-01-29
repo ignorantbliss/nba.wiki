@@ -1,4 +1,4 @@
-An **Off Delay** node is used to hold a value (such as an [[Activation]]) 'on' for a certain amount of time after the incoming signal falls to '0'.
+An **Off Delay** node is used to keep a value 'on' for a certain amount of time after the incoming signal falls to '0'.
 
 ## Inputs
 1> **Signal**: An incoming signal, often an **activation**.
