@@ -2,4 +2,4 @@
 
 The most common normal blocks are [[Grass]] and [[Stone]] blocks.
 
-Other blocks might have special effects, such as the [[Teleporter]].
+Other blocks - known as [[Special Blocks]] - might have special effects, such as the [[Teleporter]].
