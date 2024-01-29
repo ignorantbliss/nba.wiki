@@ -1,3 +1,5 @@
+Below you'll find a list of the [[Scripting]] [[Nodes]] for Noisy Big Adventure.
+
 ## Detectors
 
 [[DISTANCE]]  
