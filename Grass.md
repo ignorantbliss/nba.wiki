@@ -1,4 +1,4 @@
-Grass blocks are the most common [[Normal Blocks]] in Noisy Big Adventure, along with [[Stone]] blocks.
+**Grass** blocks are the most common [[Normal Blocks]] in Noisy Big Adventure. The default starting block in a new [[Level]] is a grass block.
 
 # Details
 **Speed**: Normal  
