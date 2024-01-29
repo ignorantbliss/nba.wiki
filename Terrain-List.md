@@ -3,9 +3,9 @@ There are a number of different [[Terrain Blocks]] in Noisy Big Adventure.
 ## Normal Blocks
 * [[Grass]]
 * [[Ice]]
-* [[Stone]]
 * [[Sand]]
-* [[Trampoline]]
+* [[Stone]]
+* [[Sprint]]
 * [[Water]]
 
 ## Special Blocks
