@@ -1,3 +1,4 @@
+![image_2024-01-30_125628250](https://github.com/ignorantbliss/nba/assets/113015055/ff6af076-50f5-4eea-891d-317bc360e1f2)
 A **Button** is a flat [[prop|Props]] that sits on a [[terrain block|terrain blocks]].
 
 It [[activates|activated]] and becomes bright when the [[Player]] touches it.
