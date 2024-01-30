@@ -1,7 +1,7 @@
 An **AND** [[scripting|Scripting]] [[node]] is used to see if two conditions are 'true' at the same time.
 
 ## Inputs
-1> **Signal 1**: An incoming signal that moves between 0 and 1
+1> **Signal 1**: An incoming signal that moves between 0 and 1  
 2> **Signal 2**: An incoming signal that moves between 0 and 1
 
 ## Outputs
