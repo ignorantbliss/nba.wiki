@@ -10,6 +10,8 @@ An **OR** [[scripting|Scripting]] [[node]] is used to see if either of two condi
 ## Usage
 This node is used if you want to check if any _one_ of two things are true, or _both_ are true.
 
+If you have more than two different conditions, you can nest several OR nodes together (where one OR node takes an input from another OR node).
+
 ## Examples
 
 ### Any Key Collected
