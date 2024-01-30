@@ -1,1 +1,0 @@
-[![](https://static.wikia.nocookie.net/progressmod95/images/d/d9/VixOS_Begin_Menu_1.png/revision/latest?cb=20230103073336)](NoisyBigAdventure)
