@@ -22,5 +22,5 @@ This will then only open the door if the player has collected _either_ or _both_
 
 ## See Also
 
-[[AND]]
+[[AND]]  
 [[NOT]]  
