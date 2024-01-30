@@ -10,6 +10,8 @@ An **AND** [[scripting|Scripting]] [[node]] is used to see if two conditions are
 ## Usage
 This node is used if you want to check if two things are happening at the same time.
 
+If you have more than two different conditions, you can nest several AND nodes together (where one AND node takes an input from another AND node).
+
 ## Examples
 
 ### All Coins Collected
