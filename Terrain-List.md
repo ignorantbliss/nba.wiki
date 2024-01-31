@@ -13,7 +13,7 @@ _What Are [[Normal Blocks]]?_
 ## Special Blocks
 _What Are [[Special Blocks]]?_
 * [[Boost]]
-* [[Electricity]]
+* [[Electricity|Energy]]
 * [[Finish]]
 * [[Lava]]
 * [[Teleporter]]
