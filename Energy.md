@@ -1,4 +1,4 @@
-**Energy Blocks** are a type of [[Special|Special Blocks]] [[Terrain Block|Terrain Blocks]] in Noisy Big Adventure.
+**Energy** or **Electricity Blocks** are a type of [[Special|Special Blocks]] [[Terrain Block|Terrain Blocks]] in Noisy Big Adventure.
 
 The moment a [[Player]] touches an Energy block, they take [[Damage]] and fly upwards.
 
