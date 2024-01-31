@@ -2,10 +2,16 @@
 
 The moment a [[Player]] touches Lava, they immediately die.
 
-### Alternate Styles
+### Poison Blocks
 
 Lava blocks can also be styled as **Poison Blocks**. These work identically to Lava, but are purple instead of orange/red.
 
+### Deadly Water
+>This section contains info from a future milestone.
+ 
+Lava blocks can also be styled as **Deadly Water**. These work identically to Lava, but look like water.
+
 ### Scripting
-_TODO: Future Milestone_  
+>This section contains info from a future milestone.
+
 When [[Activated]], Lava blocks will _cool_ to a dark version of the [[Stone]] block, allowing the player to touch the block without taking any damage. Once the activation signal stops, they return to Lava.
