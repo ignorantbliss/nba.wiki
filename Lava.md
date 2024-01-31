@@ -9,6 +9,7 @@ Lava blocks can also be styled as **Poison Blocks**. These work identically to L
 ### Deadly Water
 >This section contains info from a future milestone.
  
+
 Lava blocks can also be styled as **Deadly Water**. These work identically to Lava, but look like water.
 
 ### Scripting
