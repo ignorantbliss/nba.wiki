@@ -1,8 +1,6 @@
 **Lava Blocks** are a type of [[Special|Special Blocks]] [[Terrain Block|Terrain Blocks]] in Noisy Big Adventure.
 
-The moment a [[Player]] touches a Finish Block, they immediately take a single point of [[Damage]].
-
-The player is bounced high into the air after touching fire, allowing the player to return to any nearby blocks.
+The moment a [[Player]] touches Lava, they immediately die.
 
 ### Alternate Styles
 
