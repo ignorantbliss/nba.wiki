@@ -1,4 +1,4 @@
-Below you'll find a list of the [[Scripting]] [[Nodes]] for Noisy Big Adventure.
+Below you'll find a list of the [[Scripting]] [[nodes|node]] for Noisy Big Adventure.
 
 ## Detectors
 
