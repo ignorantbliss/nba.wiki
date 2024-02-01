@@ -14,7 +14,7 @@ Each node in your script will either...
 
 The **outputs** of a node allow you to send data to _other_ nodes.
 
-Most scripts begin with one or more nodes that **only** have outputs. This is now new information from your game enters the script. 
+Most scripts begin with one or more nodes that **only** have outputs. This is how new information from your game enters the script. 
 
 Examples of output-only nodes are [[IS ACTIVATED]] and [[IS VISIBLE]].
 
